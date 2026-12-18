@@ -1,3 +1,3 @@
 # Akshay-Portfolio
 
-Portfolio for my lil bean :)
+Designed and Developed a portfolio for a client as a commissioned project. 
